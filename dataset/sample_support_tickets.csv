@@ -1,0 +1,49 @@
+Ticket ID,Ticket Text,Category,Priority,Department,Date
+TKT-0001,Payment gateway is failing and customers cannot complete checkout,Billing,High,Finance & Billing,2026-01-02
+TKT-0002,I was charged twice for my monthly subscription,Billing,High,Finance & Billing,2026-01-03
+TKT-0003,My invoice shows an incorrect amount,Billing,Medium,Finance & Billing,2026-01-04
+TKT-0004,Please explain the tax added to my bill,Billing,Low,Finance & Billing,2026-01-05
+TKT-0005,The card payment keeps getting declined,Billing,High,Finance & Billing,2026-01-07
+TKT-0006,I need a copy of last month's invoice,Billing,Low,Finance & Billing,2026-01-09
+TKT-0007,Subscription renewal price is not correct,Billing,Medium,Finance & Billing,2026-01-11
+TKT-0008,Payment failed but money was deducted,Billing,High,Finance & Billing,2026-01-13
+TKT-0009,Production server is down for all users,Technical,High,Technical Support,2026-01-02
+TKT-0010,Application crashes whenever I upload a file,Technical,Medium,Technical Support,2026-01-04
+TKT-0011,API returns a 500 error on every request,Technical,High,Technical Support,2026-01-06
+TKT-0012,The dashboard is loading very slowly,Technical,Medium,Technical Support,2026-01-08
+TKT-0013,I cannot connect to the mobile application,Technical,Medium,Technical Support,2026-01-10
+TKT-0014,How can I configure the API integration,Technical,Low,Technical Support,2026-01-12
+TKT-0015,Notifications are not working after the update,Technical,Medium,Technical Support,2026-01-14
+TKT-0016,Security breach suspected in production environment,Technical,High,Technical Support,2026-01-16
+TKT-0017,I forgot my password and need a reset link,Account,Low,Account Services,2026-01-03
+TKT-0018,My account is locked after multiple login attempts,Account,Medium,Account Services,2026-01-05
+TKT-0019,I cannot access my account and need help urgently,Account,High,Account Services,2026-01-07
+TKT-0020,Please update the email address on my profile,Account,Low,Account Services,2026-01-09
+TKT-0021,Two factor authentication code is not arriving,Account,Medium,Account Services,2026-01-11
+TKT-0022,I want to close my customer account,Account,Low,Account Services,2026-01-13
+TKT-0023,Unknown login activity appears in my account,Account,High,Account Services,2026-01-15
+TKT-0024,How do I change my contact details,Account,Low,Account Services,2026-01-17
+TKT-0025,I returned the item but have not received my refund,Refund,Medium,Refund Operations,2026-01-03
+TKT-0026,Refund is overdue by more than three weeks,Refund,High,Refund Operations,2026-01-06
+TKT-0027,Please tell me the status of my refund,Refund,Low,Refund Operations,2026-01-09
+TKT-0028,The partial refund amount is incorrect,Refund,Medium,Refund Operations,2026-01-12
+TKT-0029,My canceled order was still charged,Refund,High,Refund Operations,2026-01-15
+TKT-0030,How long does a standard refund take,Refund,Low,Refund Operations,2026-01-18
+TKT-0031,Refund was marked complete but is not in my bank,Refund,High,Refund Operations,2026-01-21
+TKT-0032,I need to request a refund for an unused plan,Refund,Medium,Refund Operations,2026-01-24
+TKT-0033,Support agent was rude and did not resolve my issue,Complaint,Medium,Customer Experience,2026-01-04
+TKT-0034,I have contacted support three times without a response,Complaint,High,Customer Experience,2026-01-07
+TKT-0035,The resolution provided was not satisfactory,Complaint,Medium,Customer Experience,2026-01-10
+TKT-0036,I want to file a complaint about poor service,Complaint,Medium,Customer Experience,2026-01-13
+TKT-0037,My urgent complaint has been ignored for a week,Complaint,High,Customer Experience,2026-01-16
+TKT-0038,The waiting time on chat was too long,Complaint,Low,Customer Experience,2026-01-19
+TKT-0039,I received conflicting answers from two agents,Complaint,Medium,Customer Experience,2026-01-22
+TKT-0040,Please escalate my unresolved complaint,Complaint,High,Customer Experience,2026-01-25
+TKT-0041,The product arrived damaged and cannot be used,Product Issue,High,Product Support,2026-01-05
+TKT-0042,A key feature is missing from the delivered product,Product Issue,Medium,Product Support,2026-01-08
+TKT-0043,The device battery drains much faster than advertised,Product Issue,Medium,Product Support,2026-01-11
+TKT-0044,How do I activate the new product feature,Product Issue,Low,Product Support,2026-01-14
+TKT-0045,Product stopped working after only two days,Product Issue,High,Product Support,2026-01-17
+TKT-0046,The item color does not match the website image,Product Issue,Low,Product Support,2026-01-20
+TKT-0047,Software license key says it is invalid,Product Issue,Medium,Product Support,2026-01-23
+TKT-0048,Several units have the same manufacturing defect,Product Issue,High,Product Support,2026-01-26
